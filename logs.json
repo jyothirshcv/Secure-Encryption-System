@@ -1,0 +1,52 @@
+[
+    {
+        "user": "",
+        "event": "Login successful (GUI)",
+        "time": "Wed Jan 21 13:13:28 2026"
+    },
+    {
+        "user": "ptrf",
+        "event": "Login successful (GUI)",
+        "time": "Wed Jan 21 13:13:47 2026"
+    },
+    {
+        "user": "ptrf",
+        "event": "Encrypted message (GUI)",
+        "time": "Wed Jan 21 13:14:12 2026"
+    },
+    {
+        "user": "ptrf",
+        "event": "Decrypted message (GUI)",
+        "time": "Wed Jan 21 13:14:31 2026"
+    },
+    {
+        "user": "jyothirsh cv",
+        "event": "Login successful (GUI)",
+        "time": "Fri Feb  6 12:58:38 2026"
+    },
+    {
+        "user": "jyothirsh cv",
+        "event": "Encrypted file SafeScope (1).pdf",
+        "time": "Fri Feb  6 13:00:15 2026"
+    },
+    {
+        "user": "jyothirsh cv",
+        "event": "Decrypted file SafeScope (1).pdf",
+        "time": "Fri Feb  6 13:00:42 2026"
+    },
+    {
+        "user": "jyothirsh123",
+        "event": "Login successful (GUI)",
+        "time": "Fri Feb  6 13:03:44 2026"
+    },
+    {
+        "user": "jyothirsh123",
+        "event": "Encrypted file REALM_22_1_25-new.pptx",
+        "time": "Fri Feb  6 13:04:06 2026"
+    },
+    {
+        "user": "jyothirsh123",
+        "event": "Decrypted file REALM_22_1_25-new.pptx",
+        "time": "Fri Feb  6 13:04:24 2026"
+    }
+]
