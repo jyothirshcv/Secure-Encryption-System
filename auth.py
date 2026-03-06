@@ -46,7 +46,7 @@ def register():
     username = input("Enter new username: ")
 
     if username in users:
-        print("❌ User already exists")
+        print(" User already exists")
         return False
 
     password = input("Enter password: ")
@@ -56,7 +56,7 @@ def register():
     }
 
     save_users(users)
-    print("✅ Registration successful")
+    print(" Registration successful")
     return True
 
 
@@ -73,8 +73,8 @@ def login():
         if hour < 5 or hour > 23:
             print("⚠ Suspicious login time detected")
 
-        print("✅ Login successful")
+        print(" Login successful")
         return username
 
-    print("❌ Invalid credentials")
+    print(" Invalid credentials")
     return None
